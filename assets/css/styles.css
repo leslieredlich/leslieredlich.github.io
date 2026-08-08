@@ -581,6 +581,9 @@ a{ color:inherit; }
   grid-template-columns:repeat(2, minmax(0,1fr));
   gap:2rem 3rem;
 }
+/* Cierra la grilla ocupando las dos columnas */
+.stack__group--wide{ grid-column:1 / -1; }
+
 .stack__head{
   font-family:var(--mono); font-size:.68rem;
   letter-spacing:.18em; text-transform:uppercase;
